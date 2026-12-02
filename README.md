@@ -7,6 +7,11 @@ I ship production GenAI: agents, retrieval, and the cloud systems that keep them
   <a href="https://github.com/rohitdv1999/bluewhale-genai"><img src="https://img.shields.io/badge/Featured_repo-bluewhale--genai-111?style=for-the-badge&logo=github&logoColor=white" alt="bluewhale-genai" /></a>
 </p>
 
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,ts,go,aws,azure,postgres,redis,kafka,elasticsearch,docker,kubernetes,spring,nodejs,react,githubactions&perline=8" alt="Tech I use" />
+</p>
+
 ---
 
 ### Numbers I've moved
@@ -51,6 +56,22 @@ I ship production GenAI: agents, retrieval, and the cloud systems that keep them
 </td>
 </tr>
 </table>
+
+### Open source
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**bluewhale-genai**](https://github.com/rohitdv1999/bluewhale-genai) | AI core of BluewhaleAI: hybrid RAG on pgvector, multi-provider LLM gateway, agents with human approval, eval gate in CI | Python · FastAPI · Bedrock · Azure OpenAI |
+| [**bedrock-agent-workflows**](https://github.com/rohitdv1999/bedrock-agent-workflows) | Product-assistant agent: Bedrock tool use run by Step Functions, Lambda tools, human approval, Guardrails, least-privilege CDK | TypeScript · AWS CDK · Step Functions |
+| [**llm-eval-gate**](https://github.com/rohitdv1999/llm-eval-gate) | Regression gate that blocks a release when LLM/RAG quality drops: fact, citation and refusal scorers, baselines, JUnit reports | Python · CI |
+| [**mcp-career-tools**](https://github.com/rohitdv1999/mcp-career-tools) | MCP server with 13 job-search and resume tools: explainable matching, skill gaps, sponsorship and salary extraction | TypeScript · MCP |
+| [**skills-graph**](https://github.com/rohitdv1999/skills-graph) | Skills knowledge graph that explains why a candidate fits a job, what is missing and how to close the gap | Python · Neo4j · Cypher |
+| [**code-graph**](https://github.com/rohitdv1999/code-graph) | Maps Python/TypeScript repos into a call graph: callers, impact analysis, cycles, dead code, context packs for agents | Python · tree-sitter |
+| [**dispute-events-service**](https://github.com/rohitdv1999/dispute-events-service) | Event-driven dispute and chargeback service: case state machine, transactional outbox to Kafka, retry topics, PAN masking | Java 21 · Spring Boot · Kafka |
+| [**raft-kv**](https://github.com/rohitdv1999/raft-kv) | Distributed key-value store on Raft: leader election, log replication, CRC-checked write-ahead log with crash recovery | Go |
+| [**crawl-search**](https://github.com/rohitdv1999/crawl-search) | Async crawler and search engine: polite frontier, robots.txt, dedupe, BM25 with phrase search and snippets | Python · asyncio · SQLite |
+
+Every repo has tests and CI, and runs locally without cloud keys.
 
 ### What I build with
 
