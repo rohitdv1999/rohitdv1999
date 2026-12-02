@@ -1,7 +1,3 @@
-<a href="https://rohityeluri.vercel.app">
-  <img src="https://rohityeluri.vercel.app/art/hero-wide-sm.webp" alt="Rohit Yeluri — AI Engineer" width="100%" />
-</a>
-
 <h1 align="center">Rohit Yeluri</h1>
 <p align="center"><b>AI Engineer · Columbus, OH · 5+ years</b><br/>
 I ship production GenAI: agents, retrieval, and the cloud systems that keep them honest.</p>
@@ -28,35 +24,29 @@ I ship production GenAI: agents, retrieval, and the cloud systems that keep them
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://rohityeluri.vercel.app/title/autozone"><img src="https://rohityeluri.vercel.app/art/autozone-card-sm.webp" alt="AutoZone" /></a>
-<b>AutoZone</b> · AI Engineer · 2026 – now<br/>
+<a href="https://rohityeluri.vercel.app/title/autozone"><b>AutoZone</b></a> · AI Engineer · 2026 – now<br/>
 <sub>Store assistant on Amazon Bedrock agents and Step Functions. Grounded answers with sources, Redis caching, a 400-question eval suite.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://rohityeluri.vercel.app/title/wells-fargo"><img src="https://rohityeluri.vercel.app/art/wellsfargo-card-sm.webp" alt="Wells Fargo" /></a>
-<b>Wells Fargo</b> · Software Engineer · 2025 – 2026<br/>
+<a href="https://rohityeluri.vercel.app/title/wells-fargo"><b>Wells Fargo</b></a> · Software Engineer · 2025 – 2026<br/>
 <sub>Event-driven Java 17 / Spring Boot and Node.js services for disputes and chargebacks, Kafka, secure document pipelines.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://rohityeluri.vercel.app/title/myntra"><img src="https://rohityeluri.vercel.app/art/myntra-card-sm.webp" alt="Myntra" /></a>
-<b>Myntra</b> · Software Engineer · 2019 – 2022<br/>
+<a href="https://rohityeluri.vercel.app/title/myntra"><b>Myntra</b></a> · Software Engineer · 2019 – 2022<br/>
 <sub>Java microservices for orders, inventory and catalog, kept in sync with Kafka through peak sale days.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://rohityeluri.vercel.app/title/bluewhaleai"><img src="https://rohityeluri.vercel.app/art/genai-rag-card-sm.webp" alt="BluewhaleAI" /></a>
-<b>BluewhaleAI</b> · built end to end<br/>
+<a href="https://rohityeluri.vercel.app/title/bluewhaleai"><b>BluewhaleAI</b></a> · built end to end<br/>
 <sub>AI job-search platform: one gateway over Bedrock, Azure OpenAI and SageMaker, pgvector retrieval with traceable sources, LangGraph agents, MCP server. Core code: <a href="https://github.com/rohitdv1999/bluewhale-genai">bluewhale-genai</a>.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://rohityeluri.vercel.app/title/kv-store"><img src="https://rohityeluri.vercel.app/art/kv-store-card-sm.webp" alt="Distributed KV Store" /></a>
-<b>Distributed KV Store</b><br/>
+<a href="https://rohityeluri.vercel.app/title/kv-store"><b>Distributed KV Store</b></a><br/>
 <sub>Consensus, leader election, log replication and write-ahead-log durability with automatic recovery.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://rohityeluri.vercel.app/title/search-engine"><img src="https://rohityeluri.vercel.app/art/search-card-sm.webp" alt="Crawler and Search" /></a>
-<b>Crawler &amp; Search</b><br/>
+<a href="https://rohityeluri.vercel.app/title/search-engine"><b>Crawler &amp; Search</b></a><br/>
 <sub>Distributed web crawler and inverted-index search engine with ranking, caching and dedupe.</sub>
 </td>
 </tr>
